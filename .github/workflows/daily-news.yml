@@ -1,0 +1,6 @@
+ai-daily-news/
+├── fetch_ai_news.py          ← the main script
+├── requirements.txt          ← dependencies
+└── .github/
+    └── workflows/
+        └── daily-news.yml    ← the automation
